@@ -1,0 +1,11 @@
+referral_id,patient_id,received_date,referring_provider_id,referral_reason,requested_specialty,listed_urgency,referral_status,insurer,requested_gi_provider,queue_notes
+RD-2026-014,P-4008,2026-03-17,RP-044,postive FIT; intermittent rectal bleeding; Hb listed as 106 g/L,Gastroenterology,Semi-urgent,Active,Alberta Health,Dr. Patel,Queue note says no weight loss; see fax amendment for corrected Hb.
+RD-2026-015,P-4011,2026-03-18,RP-011,routine colorectal cancer screening; age 51,Gastroenterology,Routine,Active,BlueCross Advantage,Any GI,No alarm features in queue.
+RD-2026-016,P-4017,2026-03-18,RP-087,progressive dysphagia to solids; 6 kg weight loss,Gastroenterology,Semi-urgent,Active,BlueCross Advantage,Dr. Nguyen,Referral letter notes symptom duration 7 weeks.
+RD-2026-017,P-4022,2026-03-19,RP-044,IBD flare; abdominal pain; stool frequency 9/day,Gastroenterology,Urgent,Active,Alberta Health,Dr. Singh,Queue lacks CRP value; letter includes CRP.
+RD-2026-018,P-4029,2026-03-19,RP-063,RUQ pain; suspected biliary obstruction; bilirubin 68 umol/L,Gastroenterology,Urgent,Active,GreatWest Plan C,Dr. Patel,Queue says ultrasound missing; see fax cover sheet.
+RD-2026-019,P-4034,2026-03-20,RP-063,GERD refractory to PPI; no red flags,Gastroenterology,Routine,Active,Alberta Health,Any GI,Requested telehealth if possible.
+RD-2026-020,P-4040,2026-03-20,RP-011,new iron deficiency anemia; ferritin 9 ug/L; Hb 91 g/L,Gastroenterology,Semi-urgent,Active,BlueCross Advantage,Dr. Nguyen,Queue says contact phone invalid; contact log has updated phone.
+RD-2026-021,P-4046,2026-03-21,RP-087,chronic constipation; no alarm features,Gastroenterology,Routine,Active,Alberta Health,Any GI,Referral reason duplicated from prior month; current referral is active.
+RD-2026-022,P-4052,2026-03-21,RP-044,positive celiac serology; malabsorption symptoms,Gastroenterology,Semi-urgent,Active,GreatWest Plan C,Dr. Singh,Needs TTG lab attached before booking.
+RD-2026-023,P-4061,2026-03-21,RP-063,surveillance colonoscopy after polypectomy,Gastroenterology,Routine,Closed,Alberta Health,Any GI,Closed as duplicate on 2026-03-22 per contact log.

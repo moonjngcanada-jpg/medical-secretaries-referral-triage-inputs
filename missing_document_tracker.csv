@@ -1,0 +1,11 @@
+referral_id,patient_id,missing_intake_form,missing_labs,missing_imaging,missing_insurance_authorization,last_updated,tracker_notes
+RD-2026-014,P-4008,No,Yes: current CBC with verified Hb required,No,No,2026-03-20,Queue Hb conflicts with fax amendment; CBC result must be verified.
+RD-2026-015,P-4011,Yes: screening intake form,No,No,No,2026-03-20,Administrative intake form missing; not clinically urgent.
+RD-2026-016,P-4017,No,No,No,No,2026-03-20,Complete packet.
+RD-2026-017,P-4022,No,No,No,No,2026-03-21,CRP included in letter batch.
+RD-2026-018,P-4029,No,No,No,Yes: GreatWest PA needed for ERCP consult code G-ERCP-2,2026-03-21,Imaging marked present after fax update.
+RD-2026-019,P-4034,No,No,No,No,2026-03-21,Complete packet.
+RD-2026-020,P-4040,No,Yes: ferritin and CBC copies required,No,Yes: BlueCross PA for expedited endoscopy if booked <14 days,2026-03-21,Clinical facts present in queue but source documents absent.
+RD-2026-021,P-4046,Yes: constipation questionnaire,No,No,No,2026-03-21,Patient questionnaire not returned.
+RD-2026-022,P-4052,No,Yes: TTG IgA lab report required,No,Yes: GreatWest PA for celiac endoscopy bundle if booked,2026-03-21,"Patient reports lab exists, but source not attached."
+RD-2026-023,P-4061,No,No,No,No,2026-03-22,Closed duplicate; no active packet.

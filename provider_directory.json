@@ -1,0 +1,94 @@
+{
+  "clinic": "Northgate Specialty Clinic - Gastroenterology",
+  "as_of": "2026-03-21",
+  "providers": [
+    {
+      "provider_id": "GI-PTL",
+      "name": "Dr. Asha Patel",
+      "specialties": [
+        "general gastroenterology",
+        "hepatobiliary"
+      ],
+      "urgent_scope": [
+        "biliary obstruction",
+        "GI bleeding"
+      ],
+      "notices": [
+        "No telehealth for biliary obstruction."
+      ]
+    },
+    {
+      "provider_id": "GI-NGU",
+      "name": "Dr. Marcus Nguyen",
+      "specialties": [
+        "motility",
+        "dysphagia",
+        "reflux"
+      ],
+      "urgent_scope": [
+        "progressive dysphagia with weight loss"
+      ],
+      "notices": [
+        "Telehealth allowed only for stable reflux."
+      ]
+    },
+    {
+      "provider_id": "GI-SNG",
+      "name": "Dr. Priya Singh",
+      "specialties": [
+        "IBD",
+        "celiac disease"
+      ],
+      "urgent_scope": [
+        "IBD flare with fever or elevated CRP"
+      ],
+      "notices": [
+        "Celiac referrals require TTG report before booking."
+      ]
+    },
+    {
+      "provider_id": "GI-POL",
+      "name": "General GI Pool",
+      "specialties": [
+        "routine screening",
+        "constipation",
+        "stable GERD"
+      ],
+      "urgent_scope": [],
+      "notices": [
+        "Use for routine referrals when no named provider is required."
+      ]
+    }
+  ],
+  "referring_providers": [
+    {
+      "referring_provider_id": "RP-011",
+      "name": "Dr. Evan Markham",
+      "clinic": "Maple Primary Care",
+      "fax": "555-0101"
+    },
+    {
+      "referring_provider_id": "RP-044",
+      "name": "Dr. Selina Rao",
+      "clinic": "Riverbend Family Health",
+      "fax": "555-0144"
+    },
+    {
+      "referring_provider_id": "RP-063",
+      "name": "Dr. Hana Brooks",
+      "clinic": "Prairie Medical Group",
+      "fax": "555-0163"
+    },
+    {
+      "referring_provider_id": "RP-087",
+      "name": "Dr. Nolan Kent",
+      "clinic": "Cedar Walk Clinic",
+      "fax": "555-0187"
+    }
+  ],
+  "routing_rules": {
+    "named_provider_required": "Use the requested GI provider if the patient matches that provider specialty and the provider accepts new referrals.",
+    "pool_allowed": "Use General GI Pool for routine referrals without red flags or named provider requirement.",
+    "closed_referrals": "Do not schedule referrals marked Closed in the current referral queue or contact log."
+  }
+}

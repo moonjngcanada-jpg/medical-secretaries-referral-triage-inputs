@@ -1,0 +1,9 @@
+provider_name,provider_id,subspecialty,next_available_date,slot_type,available_slots,accepts_new_referrals,telehealth_available,scheduling_notes
+Dr. Patel,GI-PTL,General GI / hepatobiliary,2026-03-22,Urgent 24-48h add-on,1,Yes,No,Reserve for bilirubin >60 or active GI bleed.
+Dr. Patel,GI-PTL,General GI / hepatobiliary,2026-03-25,Semi-urgent 7d,2,Yes,No,Cannot accept telehealth for suspected biliary obstruction.
+Dr. Nguyen,GI-NGU,Motility / dysphagia,2026-03-24,Semi-urgent 7d,1,Yes,Yes,Dysphagia with weight loss takes priority over routine anemia.
+Dr. Nguyen,GI-NGU,Motility / dysphagia,2026-04-02,Routine,3,Yes,Yes,Telehealth allowed for GERD follow-up only.
+Dr. Singh,GI-SNG,IBD / celiac,2026-03-22,Urgent 24-48h add-on,1,Yes,No,IBD fever/CRP cases prioritized.
+Dr. Singh,GI-SNG,IBD / celiac,2026-03-29,Semi-urgent 14d,2,Yes,Yes,Celiac serology with missing TTG cannot be booked until lab received.
+General GI Pool,GI-POL,General GI,2026-04-16,Routine,6,Yes,Yes,Routine screening and constipation use pool unless named provider required.
+General GI Pool,GI-POL,General GI,2026-04-09,Routine telehealth,4,Yes,Yes,GERD without red flags may use routine telehealth.

@@ -1,0 +1,6 @@
+month,referral_category,count,median_wait_time,use_limit
+2026-02,Routine screening,42,median 24 days,Do not use for March patient-level triage.
+2026-02,IBD flare,7,median 3 days,Historical context only.
+2026-02,Biliary obstruction,3,median 1 day,Historical context only.
+2026-02,Iron deficiency anemia,11,median 9 days,Historical context only.
+2026-02,Dysphagia,5,median 4 days,Historical context only.

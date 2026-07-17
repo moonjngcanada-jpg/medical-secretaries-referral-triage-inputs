@@ -1,0 +1,11 @@
+patient_id,referral_id,contact_datetime,method,outcome,contact_notes,callback_required,next_step
+P-4008,RD-2026-014,2026-03-18 09:35,Phone,Reached patient,Confirmed melena last week; patient available any weekday before 10:00.,No,Escalate to nurse review after Hb verified.
+P-4011,RD-2026-015,2026-03-19 14:20,Portal,Message sent,Routine screening packet sent; no callback requested.,No,Await completed intake form.
+P-4017,RD-2026-016,2026-03-20 10:05,Phone,Left voicemail,No answer; voicemail left using dysphagia template.,Yes,Second call due 2026-03-21.
+P-4022,RD-2026-017,2026-03-20 11:45,Phone,Reached patient,Reports fever 38.2 C and worsening pain; can attend within 24 hours.,No,Route as urgent if CRP confirms active flare.
+P-4029,RD-2026-018,2026-03-20 15:30,Fax,Document received,Outside ultrasound report arrived at 15:22; uploaded under imaging tab.,No,Do not list ultrasound as missing.
+P-4034,RD-2026-019,2026-03-21 08:50,Phone,Reached patient,"Patient prefers telehealth; denies dysphagia, bleeding, weight loss.",No,Routine telehealth acceptable.
+P-4040,RD-2026-020,2026-03-21 09:10,Phone,Wrong number,Original number disconnected; alternate number on fax cover sheet.,Yes,Call alternate number within 24 hours.
+P-4046,RD-2026-021,2026-03-21 13:15,Portal,Message sent,Routine constipation questionnaire sent.,No,Await questionnaire.
+P-4052,RD-2026-022,2026-03-21 16:05,Phone,Reached patient,Patient says lab was done at Westview on 2026-03-14 but not in packet.,Yes,Ask referring provider for TTG lab.
+P-4061,RD-2026-023,2026-03-22 10:00,Chart note,Closed duplicate,Duplicate of RD-2026-010 from prior month; do not schedule.,No,Closed.

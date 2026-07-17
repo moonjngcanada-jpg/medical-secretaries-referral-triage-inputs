@@ -1,0 +1,39 @@
+You are a medical secretary at Northgate Specialty Clinic. Review the attached referral-intake packet and produce an audit-ready referral triage package for the gastroenterology clinic.
+
+Use the attached files to reconcile referral status, missing documents, urgency level, scheduling priority, and patient communication needs. Do not rely on a single file if another file conflicts with it. Use the clinic policy files as the source of truth for triage rules, required documentation, and callback timing.
+
+Attached files:
+- referral_queue_march2026.csv
+- patient_contact_log_march2026.csv
+- provider_directory.json
+- gastroenterology_triage_policy.pdf
+- missing_document_tracker.csv
+- insurance_prior_authorization_rules.pdf
+- appointment_availability_march2026.csv
+- fax_cover_sheets_scanned.png
+- referral_letter_batch.docx
+- clinic_workflow_guide.pptx
+- previous_month_referral_summary.csv
+- patient_message_templates.docx
+
+Create the following deliverables:
+
+1. A CSV file named `triaged_referral_queue.csv` that includes every active referral from `referral_queue_march2026.csv`, with columns for patient ID, referral ID, referring provider, referral reason, required specialty, triage category, missing documents, insurance authorization status, recommended appointment window, and final scheduling action.
+
+2. A DOCX file named `referral_intake_audit_summary.docx` that explains the triage decisions, identifies any conflicting information across the files, lists the source used to resolve each conflict, and summarizes which referrals require follow-up within 24 hours.
+
+3. A PDF file named `patient_callback_list.pdf` that lists only patients who need secretary follow-up, grouped by reason: missing documents, insurance authorization issue, unclear referral reason, unavailable appointment slot, or urgent callback required.
+
+4. A JSON file named `referral_status_updates.json` containing structured status updates for each active referral, including patient ID, referral ID, current status, next action, responsible party, deadline, and source files used.
+
+5. A TXT file named `source_conflict_notes.txt` explaining every case where the referral queue, contact log, fax cover sheet, missing-document tracker, provider directory, prior authorization rules, or referral letters disagreed.
+
+Important requirements:
+- Use at least 60% of the attached files directly.
+- Do not treat older summary files as the source of truth when current patient-level files conflict with them.
+- Do not invent patient information, insurance status, appointment availability, or missing documents.
+- If a required value is unavailable, mark it as `Needs verification` and explain what source is missing.
+- Preserve patient IDs and referral IDs exactly as written.
+- Use the gastroenterology triage policy to determine urgency and appointment timing.
+- Use the appointment availability file to recommend realistic scheduling actions.
+- Use the patient message templates only for communication wording, not for clinical triage decisions.
